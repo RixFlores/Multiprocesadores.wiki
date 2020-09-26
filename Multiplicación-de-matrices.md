@@ -24,13 +24,11 @@ Una vez finalizada la ejecución de nuestros ciclos for anidados, vamos a tomar 
 
 Resultados:
 
--- Imagen 6
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/mm6.bmp)
 
 Tiempo de ejecución: 
 
--- Imagen 7
-
-
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/mm7.bmp)
 
 
 
