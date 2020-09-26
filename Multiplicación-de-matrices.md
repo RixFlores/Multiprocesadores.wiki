@@ -4,7 +4,7 @@ Primero necesitamos incluir nuestras librerías, <stdio.h> y "omp.h" y definir n
 
 Después vamos a declarar todas las matrices y variables que usaremos, así como el documento .Txt en el cual vamos a guardar los resultados de nuestra multiplicación.
 
--- Imagen 1
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/mm1.bmp)
 
 Después vamos a llenar las matrices A y B que van a multiplicarse para darnos la matriz C, en este caso las llenaremos con números del 0 al 99.
 
