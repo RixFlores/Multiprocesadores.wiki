@@ -4,28 +4,23 @@ Una vez considerado esto, explicaremos el código que ejecutamos para conseguir 
 
 Primero declaramos en la parte superior todas nuestras librerías, incluida "omp.h", ya que vamos a paralelizar nuestras tareas. 
 
--- Imagen 1
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/eg1.bmp)
 
 Después de esto inicializamos nuestras variables, el número de threads, el nuevo documento que generaremos que será de tipo imagen, para almacenar pixel por pixel con escala de grises nuestra imagen original.
 
--- Imagen 2
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/eg2.bmp)
 
 También crearemos un ciclo for para copiar cabecera a una nueva imagen, y dentro del for se encuentra comentado un fragmento de código cuyo propósito es 
 obtener el número de pixeles que contiene la imagen que vamos a alterar, es importante recalcar que necesitamos imágenes con formato ".bmp", y el número de pixeles es necesario para crear otro ciclo for que tome el porcentaje de R, de G y de B de cada pixel, para con ellos crear un promedio, y cambiarlo para generar una escala de grises.
 
--- Imagen 3
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/eg3.bmp)
 
 Cabe mencionar que el promedio nuevo que generará nuestra imagen con escala de grises, fue tomado de páginas de internet y no creado por nosotros mismos, después de reacomodar cada pixel en su lugar (recorrido por el ciclo for), cerramos nuestro código y generamos nuestra nueva imagen con escala de grises implementada.
 
--- Imagen 4
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/eg4.bmp)
 
 Imagen original: 
--- Imagen 5
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/1.bmp)
 
 Imagen en escala de grises: 
--- Imagen 6
-
-
-
-
-Tomamos una imagen para poder llevar a cabo nuestro código
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/img2_dd.bmp)
