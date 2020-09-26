@@ -1,6 +1,6 @@
 En este caso vamos a programar una multiplicación de matrices utilizando hilos, y midiendo el tiempo de ejecución que tarda la matriz en ser multiplicada por una constante.
 
-Primero necesitamos incluir nuestras librerías, <stdio.h> y <omp.h> y definir nuestro número de hilos.
+Primero necesitamos incluir nuestras librerías, <stdio.h> y "omp.h" y definir nuestro número de hilos.
 
 Después vamos a declarar todas las matrices y variables que usaremos, así como el documento .Txt en el cual vamos a guardar los resultados de nuestra multiplicación.
 
