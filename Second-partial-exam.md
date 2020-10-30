@@ -48,7 +48,8 @@ For cycle to make the reflection of our image (With Schedule method)
 For cycle to apply the blur filter to our image (With Schedule method)
 ![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/capture_20201030163308541.bmp)
 
-
+# RESULTS:
+![](https://raw.githubusercontent.com/RixFlores/Multiprocesadores/master/capture_20201030174026011.bmp)
 
 
 
